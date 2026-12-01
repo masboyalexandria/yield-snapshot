@@ -6,7 +6,10 @@
 
 ## Get it free on Agensi
 
-**→ [Yield Snapshot — Top 10 Conservative Stablecoin Pools (free on Agensi)](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools)**
+**→ [Yield Snapshot — Top 10 Conservative Stablecoin Pools (free on Agensi)](https://www.agensi.io/r/MASBOY?to=/skills/yield-snapshot-top-10-conservative-stablecoin-pools)**
+
+Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
+
 
 Install it in your agent and ask for today's top 10 conservative stablecoin pools. This repo contains the full free skill package — `skills/yield-snapshot/SKILL.md`, the zero-dependency script, and a real example run.
 
@@ -57,7 +60,7 @@ Pools scoring 0–1 points are conservative. Same rules for every pool — no pr
 
 ## Want the full board?
 
-This free snapshot shows only the top 10 conservative pools. **[Stablecoin Yield Scout ($9.99 on Agensi)](https://www.agensi.io/skills/stablecoin-yield-scout-apy-ranker-with-risk-flags)** ranks every qualifying pool — 730 pools across conservative, balanced and aggressive tiers — with complete risk flags, enter/exit notes, a `board.json` your agent can quote from, and an offline HTML dashboard. Also available with Airdrop Radar in the [DeFi Radar + Yield Scout Bundle ($15)](https://www.agensi.io/bundles/defi-radar-yield-scout-bundle).
+This free snapshot shows only the top 10 conservative pools. **[Stablecoin Yield Scout ($9.99 on Agensi)](https://www.agensi.io/r/MASBOY?to=/skills/stablecoin-yield-scout-apy-ranker-with-risk-flags)** ranks every qualifying pool — 730 pools across conservative, balanced and aggressive tiers — with complete risk flags, enter/exit notes, a `board.json` your agent can quote from, and an offline HTML dashboard. Also available with Airdrop Radar in the [DeFi Radar + Yield Scout Bundle ($15)](https://www.agensi.io/r/MASBOY?to=/bundles/defi-radar-yield-scout-bundle).
 
 ## Files
 
