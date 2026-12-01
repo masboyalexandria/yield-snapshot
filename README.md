@@ -17,7 +17,7 @@ Install it in your agent and ask for today's top 10 conservative stablecoin pool
 
 One command fetches every yield pool DefiLlama tracks, keeps the stablecoin pools with at least $1M TVL, scores each one with documented risk points (reward-token dependence, APY versus its own 30-day mean, TVL depth, tracked age, impermanent-loss risk, multi-asset exposure, very high APY), and prints the top 10 pools that pass the conservative screen — ranked by APY, each with protocol, chain, asset, live APY, 30-day mean APY, TVL, a DefiLlama pool link, and a one-line note explaining why it earned its tier.
 
-## Real run — 1 Dec 2026
+## Real run — 2 Dec 2026
 
 Scanned **15,900 pools**; 730 stablecoin pools passed the base filter; **130 qualified as conservative**. Top 3:
 
@@ -60,13 +60,13 @@ Pools scoring 0–1 points are conservative. Same rules for every pool — no pr
 
 ## Want the full board?
 
-This free snapshot shows only the top 10 conservative pools. **[Stablecoin Yield Scout ($9.99 on Agensi)](https://www.agensi.io/r/MASBOY?to=/skills/stablecoin-yield-scout-apy-ranker-with-risk-flags)** ranks every qualifying pool — 730 pools across conservative, balanced and aggressive tiers — with complete risk flags, enter/exit notes, a `board.json` your agent can quote from, and an offline HTML dashboard. Also available with Airdrop Radar in the [DeFi Radar + Yield Scout Bundle ($15)](https://www.agensi.io/r/MASBOY?to=/bundles/defi-radar-yield-scout-bundle).
+This free snapshot shows only the top 10 conservative pools. **[Stablecoin Yield Scout ($9.99 on Agensi)](https://www.agensi.io/r/MASBOY?to=/skills/stablecoin-yield-scout-apy-ranker-with-risk-flags)** ranks every qualifying pool — 726 pools across conservative, balanced and aggressive tiers — with complete risk flags, enter/exit notes, a `board.json` your agent can quote from, and an offline HTML dashboard. Also available with Airdrop Radar in the [DeFi Radar + Yield Scout Bundle ($15)](https://www.agensi.io/r/MASBOY?to=/bundles/defi-radar-yield-scout-bundle).
 
 ## Files
 
 - `SKILL.md` — agent instructions, scoring rules, no-shell fallback path
 - `scripts/run.mjs` — the one command above
-- `skills/yield-snapshot/examples/example-snapshot.md` — output from the real 1 Dec 2026 run
+- `skills/yield-snapshot/examples/example-snapshot.md` — output from the real 2 Dec 2026 run
 
 ## License
 
