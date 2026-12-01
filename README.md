@@ -8,7 +8,7 @@
 
 **→ [Yield Snapshot — Top 10 Conservative Stablecoin Pools (free on Agensi)](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools)**
 
-Install it in your agent and ask for today's top 10 conservative stablecoin pools. This repo contains the full free skill package — `SKILL.md`, the zero-dependency script, and a real example run.
+Install it in your agent and ask for today's top 10 conservative stablecoin pools. This repo contains the full free skill package — `skills/yield-snapshot/SKILL.md`, the zero-dependency script, and a real example run.
 
 ## What it does
 
@@ -24,17 +24,17 @@ Scanned **15,900 pools**; 730 stablecoin pools passed the base filter; **130 qua
 | 2 | accountable | Monad | USDC | 9.50% | 10.55% | $50.0M |
 | 3 | zerobase-cedefi | Ethereum | USDT | 9.00% | 9.00% | $14.1M |
 
-The interesting part is what the conservative filter removes: the highest raw APY in the scan was **112.91%** — a pool whose current rate sits far above its own 30-day mean, exactly the pattern that collapses after you deposit. A top-10 list sorted by raw APY would have put that trap first. Full table: [`examples/example-snapshot.md`](examples/example-snapshot.md).
+The interesting part is what the conservative filter removes: the highest raw APY in the scan was **112.91%** — a pool whose current rate sits far above its own 30-day mean, exactly the pattern that collapses after you deposit. A top-10 list sorted by raw APY would have put that trap first. Full table: [`skills/yield-snapshot/examples/example-snapshot.md`](skills/yield-snapshot/examples/example-snapshot.md).
 
 ## Quick start
 
 Requires Node.js 22 or newer. Zero dependencies, no API key.
 
 ```sh
-node scripts/run.mjs
+node skills/yield-snapshot/scripts/run.mjs
 ```
 
-Prints the markdown table and writes `scripts/out/snapshot.json` with the same rows plus run metadata. Options: `--out <dir>`, `--input <pools.json>` to re-run against a saved API response. If the fetch fails, the script says so and exits without writing anything — it never invents or reuses stale numbers.
+Prints the markdown table and writes `skills/yield-snapshot/scripts/out/snapshot.json` with the same rows plus run metadata. Options: `--out <dir>`, `--input <pools.json>` to re-run against a saved API response. If the fetch fails, the script says so and exits without writing anything — it never invents or reuses stale numbers.
 
 ## The conservative screen
 
@@ -63,7 +63,7 @@ This free snapshot shows only the top 10 conservative pools. **[Stablecoin Yield
 
 - `SKILL.md` — agent instructions, scoring rules, no-shell fallback path
 - `scripts/run.mjs` — the one command above
-- `examples/example-snapshot.md` — output from the real 1 Dec 2026 run
+- `skills/yield-snapshot/examples/example-snapshot.md` — output from the real 1 Dec 2026 run
 
 ## License
 

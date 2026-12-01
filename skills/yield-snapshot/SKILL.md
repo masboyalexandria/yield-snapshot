@@ -1,6 +1,7 @@
 ---
 name: yield-snapshot
 description: Show the top 10 conservative stablecoin yield pools right now, ranked by live APY with TVL, 30-day mean APY and a plain-language reason each pool qualifies. Use when someone wants a quick, safer-first shortlist of stablecoin yields without the full multi-tier board.
+license: MIT
 ---
 
 # Yield Snapshot
